@@ -22,9 +22,9 @@ A beginner-friendly command-line Python calculator that performs four basic oper
 ## 🚀 How to Run
 
 1. Ensure you have **Python** installed on your system.
-2. Save the code in a file named `calculator.py`.
+2. Save the code in a file named `main.py`.
 3. Open your terminal or command prompt.
 4. Run the script with:
 
 ```bash
-python calculator.py
+python main.py
